@@ -324,9 +324,13 @@
       }
       .nav-links.is-open { display: flex; }
       .hero { min-height: calc(79 * min(var(--vh, 1vh), 1vh)); }
-      .hero-content { padding-block: 5rem 4.5rem; grid-template-columns: 1fr; gap: 2.8rem; }
-      .hero-logo-zone { min-height: 0; justify-content: center; }
-      .hero-logo { width: min(430px, 88vw); object-position: center; }
+      .hero { align-items: flex-start; }
+      .hero::after { top: calc((100vh - 65px) / 2 - 185px); top: calc((100svh - 65px) / 2 - 185px); }
+      .orbit-dot { top: calc((100vh - 65px) * 0.45); top: calc((100svh - 65px) * 0.45); }
+      .hero-content { padding-block: 0 4.5rem; grid-template-columns: 1fr; gap: 0; }
+      .hero-logo-zone { min-height: calc(100vh - 65px); min-height: calc(100svh - 65px); justify-content: center; align-items: center; }
+      .hero-logo { width: min(300px, 62vw); object-position: center; }
+      .hero-text-zone { padding-top: 2rem; }
       .hero-text-zone { max-width: none; }
       .hero-text-zone .hero-title { font-size: clamp(3.4rem, 15vw, 5.2rem); }
       .identity-section, .actions-section, .principles-section { padding-block: 5rem; }
