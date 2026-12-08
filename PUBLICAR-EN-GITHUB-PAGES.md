@@ -1,13 +1,13 @@
 # Publicar / actualizar la web (GitHub Pages)
 
-Repo: https://github.com/dmiann15/celestar-web (público). URL: https://dmiann15.github.io/celestar-web/
+Repo: https://github.com/dmiann15/Celestar-Web (público). URL: https://dmiann15.github.io/Celestar-Web/
 
 ## Primera vez (en la carpeta Pagina, con Git instalado)
 ```
 git init -b main
 git add .
 git commit -m "Sitio CelestAr"
-git remote add origin https://github.com/dmiann15/celestar-web.git
+git remote add origin https://github.com/dmiann15/Celestar-Web.git
 git push -u origin main
 ```
 Luego en GitHub: Settings > Pages > Source: "Deploy from a branch" > Branch: main / (root) > Save.
